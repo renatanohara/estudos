@@ -287,12 +287,115 @@ Planejamento:
 
 ## Aula 04: Shift left testing
 
+Uma abordagem de teste para realizar atividades de teste e garantia da qualidade o mais cedo possível no ciclo devida de desenvolvimento de software.
+
+![alt text](image-34.png)
+
+![alt text](image-35.png)
+
+![alt text](image-36.png)
+
+Como trazer o testes para o inicio do projeto? Envolvendo o QA nas etapas que antecedem os testes.
+
+![alt text](image-37.png)
+
+* Envolver os desenvolvedores nos testes
+* Automatizar para reduzir os erros humanos e trazer feedbacks mais rápidos
+* Testar continuamente em todas as fases
+
+### Benefícios
+
+* Prevenção de bugs: Se eu achar um erro na história de usuário, vou previnir que o desenvolvedor construa a funcionalidade "errada" e aquilo vire um erro no futuro.
+* Redução de custo: quanto mais cedo um erro é encontrado, mais barato ele é.
+* Redução de tempo de entrega: quanto antes eu encontro o problema, menos retrabalho eu gero.
+* Maior eficiência no clico de desenvolvimento: A qualidade será inserida no ciclo todo.
+* Maior colaboração entre o time: a cultura de que a qualidade é uma responsabilidade de todos é firmada.
+* Feedback rápido e frequente: cada fase pode oferecer um feedback de como está a aderencia do projeto.
+
 ---
 
 <br><br>
 <div style="page-break-after: always;"></div>
 
 ## Aula 05: Analise de risco em testes de software
+
+**Risco** é um possível evento, perigo, ameaça ou situação cuja ocorrência causa um efeito adverso. Um fator que pode resultar em consequências negativas.
+
+O nível de risco é determinado pela **probabilidade** do evento e pelo **impacto** desse evento.
+
+* Riscos de Projeto
+    * Questões organizacionais
+        * Falta de alinhamento com a equipe
+        * Prazo mal definido
+        * Falta de priorização clara
+    * Pessoas
+        * Falta de capaccitação
+        * Alta rotatividade
+        * Questões pessoais
+    * Técnico
+        * Conhecimento inadequado
+        * Debto técnico
+    * Financeiro
+        * Falta de orçamento
+    * Terceiros
+        * Dependência de serviços externos instáveis
+
+* Riscos de Produto
+    * Insatisfação do usuário
+        * Usuário ter experiência ruim devido a muitos bugs, interface confusa, lentidção
+    * Perda de receita, confiança, reputação
+        * Vazamento de dados
+    * Danos a terceiros
+    * Custos
+        * Retrabalhos
+    * Penalidades criminais
+        * LGPD
+    * Danos físicos
+        * Softwares que controla maquinários
+
+
+![alt text](image-38.png)
+
+---
+
+### Análise de risco
+
+A análise de riscos consiste na **identificação** e na **avaliação** de riscos.
+
+A identificação de riscos consiste em gerar uma lista de riscos;
+
+A avaliação de riscos envolve a categorização, a determnação da probabilidade e do impacto dos riscos, a priorização e a proposta de maneiras de lidar com eles.
+
+---
+
+### APR
+
+A Análise Preliminar de Riscos (APR) é uma técnica sistemática utilizada para identificar e avaliar riscos em projetos, e produtos especialmente nas fases iniciais de desenvolvimento.
+
+**Objetivos**
+* Identificar riscos
+* Avaliar o impácto
+* Avaliar a propabilidade
+* Priorizar riscos
+* Definir medidas mitigatórias
+
+![alt text](image-39.png)
+
+![alt text](image-40.png)
+
+![alt text](image-41.png)
+
+![alt text](image-42.png)
+
+---
+
+### Diretriz
+
+* Faça reunições de brainstorming envolvendo o time todo;
+* Mapeia o histórico de falhas e ou Riscos já conhecidos;
+* Pergunto o que pode dar errado;
+* Identifique o impacto se o item não for atendido;
+* Identifique a complexidade do código ou funcionalidade;
 
 ---
 
@@ -301,7 +404,93 @@ Planejamento:
 
 ## Aula 06: Estratégias de testes de AP
 
+Uam descrição de como realizar testes para atingir os seus objetivos em determinadas circunstâncias.
+
+Ela orienta como os testes serão conduzidos para garantir que o produto atenda aos requisitos de qualidade desejados.
+
+* Objetivos do testes
+    * Defineclaramente o que os testes devem alcançar, como verificar a funcionalidade, a performance, a segurança e a usabilidade do software.
+    * Ex baseado no exemplo do e-commercer: 
+        * Garantir que todas as funcionalidades essesncias (navegação de produtos, carrinho de compras, checkout, etc.) funcione conforme o especificado.
+        * Verificar a performance do aplicativo sob diferentes cargas de usuários.
+        * Assegurar a compatibildiade em diversos dispositivos e navegadores.
+        * validar a segurança das transações e dados pessoais dos usuários.
+        * Avaliar a usuabilidade e a experiência do usuário.
+
 ---
 
-<br><br>
-<div style="page-break-after: always;"></div>
+* Escopo de testes
+    * Especifica quais funcionalidades e característica sdo software serão testadas e quais serão excluídas. 
+    * Definir quais testes fazem parte do projeto que estamos trabalhando.
+
+---
+
+* Tipos de Testes:
+    * **Testes funcionais:** Verifica todas as funcionalidades essenciais, como cadastro de usuário, navegação de produtos, adição ao carrinho, checkout e pagamento, estão funcionando corretamente.
+    * **Testes de integração:** Verifica a integração entre módulos, como login de usuário e navegação de produtos. Valida se os diferntes sistemas integrado ao e-commercer, como getways de pagamento e sistemas de estoque, funcionam corretamente em conjuto.
+    * **Testes de regressão:** Serão realizados após cada atualização ou correção de bug para garantir que nenhuma funcionalidade existente foi comprometida.
+    * **Testes de performance:** Incluindo testes de carga e estresse para avaliar como o aplicativo se comporta sob diferentes condições de uso.
+    * **Testes de segurança:** Foco na proteção de dados dos usuários e transações financeiras.
+    * **Testes de Compatibildiade:** Garantir que o e-commerce funione corretamente em diferentes navegadores, dispositivos e sistema operacionais.
+    * **Testes de Usabilidade:** Avaliar a experiência do usuário, verificando se o site é fácil de navegar, intuitivo e oferece uma boainteração em diferentes dispositivos.
+
+---
+
+* Ambientes de teste
+    * Detalha o ambiente onde os testes serão realizados.
+        * **Site**: Ambiente Stager
+        * **Navegadores:** Chrome, Safare e Firefox
+        * **Dispositivos móveis Físicos:** iPhone 12, Samsungo Galaxy S21.
+        * **Emuladores**: Diferentes versões de iOS e Android.
+        * **Conexões de Rede:** Wi-Fi, 4G, 5G.
+
+---
+
+* Ferramentas
+    * Identifica as ferramentas necessárias para tealizar os testes.
+        * **Gerenciamento de testes:** XRay
+        * **Testes de integração:** Postman
+        * **Teste de Sistema:** Cypress
+        * **Testes de Performance:** JMeter e K6
+        * **Testes de Compatibilidade:** Browser Stack
+
+---
+
+* Critérios de entrada e saída
+    * Definir os critérios que devem ser atendidos antes de iniciar os testes (critérios de entrada) e os critérios para considerar um testes como concluído (critériso de saída).
+
+        * **Critérios de Entrada**
+            * Ambiente de testes configurado
+            * Requisitos e especificações de funcionalidades disponíveis
+            * Dados de teste preparados.
+
+
+        * **Critérios de Saída**
+            * Execução de todos os casos de teste planejados.
+            * Nenhum defeito crítico ou bloqueador aberto.
+            * Relatório de teste aprovado pelos stakeholders.
+
+
+---
+
+* Gerenciamento de defeitos
+
+     * acompanhamento do bug desde sua descoberta, registro, acompanhamento, resolução, disponibilização, resteste e fechamento.
+
+     * Incluir a ferramenta de rastreamento de defeitos e as responsabilidades dos membros da equipe.
+        * Defeitos identificados serão registrados no Jura como Bug.
+        * Priorização dos defeitos: Crítico, Alto, Médio, Baixo.
+        * Revisões diárias dos defeitos para priorização e correção.
+
+![alt text](image-43.png)
+
+
+---
+
+* Métricas
+
+![alt text](image-44.png)
+
+
+
+
