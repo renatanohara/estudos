@@ -8,7 +8,7 @@
 
 * Determina que estes satisfazem os requisitos específicados, para demonstrar que são adequados para o propósito e para detectar defeitos.
 
-![alt text](image-10.png)
+![alt text](imagens/image-10.png)
 
 ### Importâancia do teste de software
 
@@ -34,7 +34,7 @@
 
 Um tipo de teste é um grupo de atividades de teestes direcionada a testar características específicas de um software ou parte de um sistema, com base em objetivos de testes específicos. 
 
-![alt text](image-11.png)
+![alt text](imagens/image-11.png)
 
 ### Quais são os tipos de teste
 
@@ -146,7 +146,7 @@ Modelo visual e conceitual proposto por Mike Cohn que sugere a distribuição id
 
 Atualmente este modelo sofreu algumas alterações e podemos nos basear no moodelo de piramide que a Google aplica internamente.
 
-![alt text](image-12.png)
+![alt text](imagens/image-12.png)
 
 ### Benefícios da pirâmide de teste
 

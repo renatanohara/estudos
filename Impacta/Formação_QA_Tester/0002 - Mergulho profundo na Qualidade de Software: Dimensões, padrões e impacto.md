@@ -92,7 +92,7 @@ Atividades centradasa em proporcionar confiança no cumprimento dos requisitos d
 * Melhoria contínua.
 
 
-![alt text](imagens/image-1.png)
+![alt text](imagens/imagens/image-1.png)
 
 ---
 

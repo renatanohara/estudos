@@ -25,11 +25,11 @@ Um plano de teste descreve os objetivos, recursos e os processos de um projeto d
 
 Exemplos de papeis:
 
-![alt text](image-23.png)
+![alt text](imagens/image-23.png)
 
 Exemplo de necessidade de contratação:
 
-![alt text](image-24.png)
+![alt text](imagens/image-24.png)
 
 * Comunicação
     * Quais serão os meios de comunicações oficiais? Qual será a frequência?
@@ -66,7 +66,7 @@ Exemplo de necessidade de contratação:
 
 Exemplo de riscos:
 
-![alt text](image-25.png)
+![alt text](imagens/image-25.png)
 
 * Estratégia de teste
     * Uma estratégia de teste de software é um plano de alto nível que descreve a abordagem e os princípios a serem seguidos para testar um sistema ou aplicação.
@@ -84,14 +84,14 @@ Exemplo de riscos:
 
 Exemplos de custos:
 
-![alt text](image-26.png)
+![alt text](imagens/image-26.png)
 
 * Cronograma
     * Um plano detalhado que define quando as atividades de teste ocorrerão, desde a preparação até a execução e encerramento dos testes.
 
 Exemplo de cronograma:
 
-![alt text](image-27.png)
+![alt text](imagens/image-27.png)
 
 ---
 
@@ -131,15 +131,15 @@ Então dentro de um cenário de teste é muito comum termos vários casos de tes
 * Cronograma (fase em que o teste será realizado)
 * Interdependências, caso exitam, entre os casos de teste.
 
-![alt text](image-28.png)
+![alt text](imagens/image-28.png)
 
 Exemplo de história de usuário e casos de teste
 
-![alt text](image-29.png)
+![alt text](imagens/image-29.png)
 
-![alt text](image-30.png)
+![alt text](imagens/image-30.png)
 
-![alt text](image-31.png)
+![alt text](imagens/image-31.png)
 
 
 **Boas práticas para escrever panos de teste**
@@ -289,15 +289,15 @@ Planejamento:
 
 Uma abordagem de teste para realizar atividades de teste e garantia da qualidade o mais cedo possível no ciclo devida de desenvolvimento de software.
 
-![alt text](image-34.png)
+![alt text](imagens/image-34.png)
 
-![alt text](image-35.png)
+![alt text](imagens/image-35.png)
 
-![alt text](image-36.png)
+![alt text](imagens/image-36.png)
 
 Como trazer o testes para o inicio do projeto? Envolvendo o QA nas etapas que antecedem os testes.
 
-![alt text](image-37.png)
+![alt text](imagens/image-37.png)
 
 * Envolver os desenvolvedores nos testes
 * Automatizar para reduzir os erros humanos e trazer feedbacks mais rápidos
@@ -354,7 +354,7 @@ O nível de risco é determinado pela **probabilidade** do evento e pelo **impac
         * Softwares que controla maquinários
 
 
-![alt text](image-38.png)
+![alt text](imagens/image-38.png)
 
 ---
 
@@ -379,13 +379,13 @@ A Análise Preliminar de Riscos (APR) é uma técnica sistemática utilizada par
 * Priorizar riscos
 * Definir medidas mitigatórias
 
-![alt text](image-39.png)
+![alt text](imagens/image-39.png)
 
-![alt text](image-40.png)
+![alt text](imagens/image-40.png)
 
-![alt text](image-41.png)
+![alt text](imagens/image-41.png)
 
-![alt text](image-42.png)
+![alt text](imagens/image-42.png)
 
 ---
 
@@ -482,14 +482,14 @@ Ela orienta como os testes serão conduzidos para garantir que o produto atenda 
         * Priorização dos defeitos: Crítico, Alto, Médio, Baixo.
         * Revisões diárias dos defeitos para priorização e correção.
 
-![alt text](image-43.png)
+![alt text](imagens/image-43.png)
 
 
 ---
 
 * Métricas
 
-![alt text](image-44.png)
+![alt text](imagens/image-44.png)
 
 
 

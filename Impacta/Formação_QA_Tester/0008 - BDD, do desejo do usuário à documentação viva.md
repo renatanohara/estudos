@@ -12,7 +12,7 @@
 
 **Test-Driven Developmen** é uma prática de desenvolvimento de softare onde os testes são escritos antes do código de produção.
 
-![alt text](image-59.png)
+![alt text](imagens/image-59.png)
 
 ---
 
@@ -85,11 +85,11 @@ Cada cenário é estruturado com:
 * O Gherkn descreve o comportamento do sistema de forma **declaravira**, não **imperativa** como um caso de teste.
 * Deve fornecer uma visão clara e concisa dos cenários de uso.
 
-![alt text](image-60.png)
+![alt text](imagens/image-60.png)
 
-![alt text](image-61.png)
+![alt text](imagens/image-61.png)
 
-![alt text](image-62.png)
+![alt text](imagens/image-62.png)
 
 ---
 
@@ -228,7 +228,7 @@ observe que todos os cenários começam do mesmo jeito "DADO que acesse a págin
 
 Para otimizar a escrita dos testes, podemos colocar esse passo em comum como "contexto" dos cenários de teste, ficanod desta forma:
 
-![alt text](image-63.png)
+![alt text](imagens/image-63.png)
 
 
 
@@ -244,6 +244,53 @@ Para otimizar a escrita dos testes, podemos colocar esse passo em comum como "co
 
 ## Aula 05: Cucumber - Ferramenta de apoio ao BDD
 
+### O que é Cucumber?
+
+* É uma ferramenta de software que facilita o Desenvolvimento orientado a comportamento (BDD - Behavior-Driven-Development);
+* Ele permite que você escreva testes que são facilmente commpreensíveis por todas as partes interessadas do projeto, usando linguagem Gherkin.
+
+---
+
+### Características do Cucumber:
+
+* Cucumber utiliza a linguagem Gherkin para definir cenários de testes.
+* Permite automação de testes escritos em Gherkin.
+* Suporta diversas linguagens de programação.
+* Favorece a colaboração entre desenvolvedores, testadores e analistas.
+* Oferece feedback rápido ao integrar testes em pipelines de CI/CD.
+
+---
+
+### Palavras reservadas
+
+* Feature
+* Scenario
+* Given
+* When
+* Then
+* And
+* Scenario Outiline
+* Bacground
+* Examples
+
+---
+
+### Hands-on
+
+#language: pt
+
+Funcionalidade: Calculadora
+Como não sei fazer conta de cabeça
+Quero usar a calculadora do sistema
+Para obter os resultados corretos
+
+Cenário: Soma de dois números
+Dado que acesse a calculadora
+Quando eu somar 2 + 3
+Então o resultado da soma dever ser 5
+
+
+
 ---
 
 <br><br>
@@ -251,3 +298,79 @@ Para otimizar a escrita dos testes, podemos colocar esse passo em comum como "co
 
 ## Aula 06: Critérios de aceitação em Gherkin
 
+* **História de usuáario**
+    * Como cliente,
+    Quero escolher a forma de envio durante o processo de finaliação de compra e visualizar o valor total autalizado,
+    Para que eu possa ter clareza dos custos totais antes de finalizar a compra.
+
+---
+
+* **Critérios de aceite**
+    * O usuário pode escolher entre diferentes métodos de envio, com base em prazos e custos
+    * O sistema deve exibir o valor do frete de acordo com a opção de envio selecionada
+    * O valor total da compra (incluindo o frete) é atualizado e exibido automaticamente
+    * O usuário pode prosseguir para a seleção do método de pagamento após escolher a forma de envio. 
+
+---
+
+* **Critérios com Gherkin:**
+
+1. O usuário pode escolher entre diferentes métodos de envio, com base em prazos e custos.
+
+* **Cenário**: Exibir opções de envio com prazos e custos
+   * **Dado** que o usuário está na tela de checkout
+   * **Quando** visualiza as opções de envio
+   * **Então** o sistema deve exibir diferentes métodos de envio, indicando o prazo de entrega e o custo de cada opção.
+
+---
+* **Esquema do Cenário:** Exibir opções de envio com prazos e custos
+    * **Dado** que o usuário está na tela de checkout
+    * **Quando** o cliente visualiza as <Opções de envio>
+    * **Então** O sistema deve exibir os diferentes <prazos> e <custos> correspondentes a cada opção de envio.
+
+---
+
+Exemplos:
+
+
+|  Opções de envio | prazos | custos | 
+| ------------- | ------------- | ------------- |
+| Envio Padrão  | 5 a 7 dias  | R$ 10,00 |
+| Envio Prioritário | 1 dia útil | R$ 30,00 |
+| Retirada na Loja  | Imediato  | R$ 0,00 |
+
+---
+
+3. O sistema deve exibir o valor do frete de acordo com a opção de envio selecionada
+
+* **Cenário:** Exibir o valor do frete de acordo com a opção de envio selecionada
+    * **Dado** que o usuário está na tela de checkout com opções de envio exibidas
+    * **Quando** seleciona um método de envio
+    * **Então** o sistema deve exibir o valor do frete correspondente ao mpetodo de envio selecionado
+
+---
+
+3. O valor total da compra (incluindo frete) é atualizado e exibido automaticamente.
+
+* **Cenário:** Atualizar e exibir o valor total da compra automaticamente ao incluir o frete
+
+    * **Dado** que o usuário está na tela de checkout com um método de envio selecionado
+    * **Quando** o sistema exibe o valor do frete
+    * **Então** o valor total da compra, incluindo o frete, deve ser atualizado automaticamente.
+
+---
+
+4. O usuário pode prosseguir para a seleção do método de pagamento após escolher a forma de envio
+
+@Positivo
+* **Cenário:** Prosseguir para seleção do método de pagamento
+    * **Dado** que o usuário está na tela de checkout com um método de envio selecionado
+    * **Quando** confirma a seleção do método de envio
+    * **Então** o sistema deve permitir que o usuário prossiga para a tela de seleção do método de 
+    
+@negativo
+* **Cenário:** Impedir prosseguimento para seleção de pagamento sem escolher método de envio
+    * **Dado** que o usuário está na tela de checkout **sem** um método de envio selecionado
+    * **quando** tenta prosseguir para tela de seleção do método de pagamento
+    * **entao** o sistema deve exibir a mensagem "Por favor, selecione um método de envio"
+    * **E** não deve permitir que o usuároo avance para a tela de seleção do método de pagamento.

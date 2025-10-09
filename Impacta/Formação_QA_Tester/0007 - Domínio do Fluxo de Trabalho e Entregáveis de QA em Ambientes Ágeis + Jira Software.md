@@ -121,7 +121,7 @@ Um épico é um grande corpo de trabalho que precisa ser desenvolvido e que, ger
 
     * Este épico abrange todo o processo de finalização da compra, desde o carrinho até o pagamento.
 
-![alt text](image-52.png)
+![alt text](imagens/image-52.png)
 
 ---
 
@@ -152,7 +152,7 @@ As tarefas são unidades detalhadas de trabalho que precisam ser concluídas par
     * Executar teste de performance
     * Criar automação de teste do carrinho
 
-![alt text](image-53.png)
+![alt text](imagens/image-53.png)
 
 ---
 
@@ -195,7 +195,7 @@ A história é invest? Essa funcionalidade é independente? É possível negocia
 
 ---
 
-### COnstrindo os critérios de aceite
+### Constrindo os critérios de aceite
 
 * **Critérios de aceite**
     * O usuário pode escolher entre diferentes métodos de envio, com base em prazos e custos
@@ -221,26 +221,26 @@ A história é invest? Essa funcionalidade é independente? É possível negocia
 
 * Velocidade (velocity)
     * Mede a quantidade de trabalho que a equipe consegue concluir em uma sprint. É calculada somando o número de pontos de história ou tarefas concluídas.
-    ![alt text](image-54.png)
+    ![alt text](imagens/image-54.png)
 ---
 
 * Lead Time
     * Mede o **tempo total** que uma tarefa ou item de trabalho leva para ser concluído desde o momento em que é solicitada até a sua entrega. encloba **todo o clico de vida do item**, incluindo o tempo de espera.
-     ![alt text](image-55.png)
+     ![alt text](imagens/image-55.png)
 ---
 
 * Cycle time
     * Mede o **tempo** que uma equipe leva para concluir uma tarefa, desde o momento em que começa a trabalhar nela até sua conclusão. O objetivo é acompanhar a **duração do ciclo de vida** de um item de trabalho
-    ![alt text](image-56.png)
+    ![alt text](imagens/image-56.png)
 ---
 
 * Throughput
     * Quantidade de itens de trabalho (como histórias de usuário, bugs, tarefas) que são concluídos em um determinado período.
-    ![alt text](image-57.png)
+    ![alt text](imagens/image-57.png)
 ---
 
 * Criados vs resolvido
     * Criados versus resolvidos podem ser usados para mostrar a diferença entre o número de pendências criadas e o número de pendencias solucionadas ao longo do tempo.
-    ![alt text](image-58.png)
+    ![alt text](imagens/image-58.png)
 ---
 

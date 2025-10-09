@@ -43,15 +43,15 @@ O Manifeto Ágil é composto por quatro valores e doze princípios.
 
 Modelo tradicional:
 
-![alt text](image-45.png)
+![alt text](imagens/image-45.png)
 
 Modelo ágil:
 
-![alt text](image-46.png)
+![alt text](imagens/image-46.png)
 
 ---
 
-![alt text](image-47.png)
+![alt text](imagens/image-47.png)
 
 ---
 
@@ -68,7 +68,7 @@ Modelo ágil:
 * Foi projetado para ajudar equipes a desenvolverem produtos de alta qualidade deforma iteratia e incremetal.
 * Estimula as equipes a aprederem com as experiências, a se organizarem enquanto resolvem um problema.
 
-![alt text](image-48.png)
+![alt text](imagens/image-48.png)
 
 
 
@@ -138,7 +138,7 @@ Facilitador: Product Owner
 
 ### PlanningPoker
 
-![alt text](image-49.png)
+![alt text](imagens/image-49.png)
 
 <br><br>
 <div style="page-break-after: always;"></div>
@@ -206,7 +206,7 @@ Exemplo: auxílio na identificação da melhor arquitetura pensando em qualidade
 * O dev team vai sanar todas as dúvidas do PO.
 * A agenda deve ser aberta a demais stakeholders.
 
-![alt text](image-50.png)
+![alt text](imagens/image-50.png)
 
 ---
 
@@ -239,7 +239,7 @@ Exemplo: auxílio na identificação da melhor arquitetura pensando em qualidade
 
 * **Objetivo:** Cerimônia com o objetivo de identificar o que foi bem, o que pode ser melhorado e quais ações serão toamadas para melhorar
 
-![alt text](image-51.png)
+![alt text](imagens/image-51.png)
 
 ---
 

@@ -96,11 +96,11 @@ Os tipos de falhas que ocorreram em outros aplicativos semelhantes
 * É uma extensão do particionamento de equivaência;
 * Só pode ser usada quando a partição é ordenada, consistindo em dado numéricos ou sequenciais;
 
-![alt text](image-13.png)
+![alt text](imagens/image-13.png)
 
-![alt text](image-15.png)
+![alt text](imagens/image-15.png)
 
-![alt text](image-14.png)
+![alt text](imagens/image-14.png)
 
 ---
 
@@ -133,11 +133,11 @@ Os tipos de falhas que ocorreram em outros aplicativos semelhantes
 
 * Útil para testar regras de negócio com diferentes condições de combinações que levam à resultados diferentes.
 
-![alt text](image-16.png)
+![alt text](imagens/image-16.png)
 
-![alt text](image-17.png)
+![alt text](imagens/image-17.png)
 
-![alt text](image-18.png)
+![alt text](imagens/image-18.png)
 
 ---
 
@@ -154,7 +154,7 @@ Os tipos de falhas que ocorreram em outros aplicativos semelhantes
 * RN03: Cada aula tem um limite de 30 alunos. Se a capacidade for aringida, o aluno deve ser colocado em uma lista de espera.
 * RN04: Alunos antigos matriculados há mais de 2 anos tem direito a um desconto de 15% nas mensalidades.
 
-![alt text](image-19.png)
+![alt text](imagens/image-19.png)
 
 ---
 
@@ -169,9 +169,9 @@ Os tipos de falhas que ocorreram em outros aplicativos semelhantes
 
 * O objetivo é garantir que todas as transições entre os estados sejam corretamente implementadas e que o sistema funcione corretamente em todos os etados possíveis. 
 
-![alt text](image-20.png)
+![alt text](imagens/image-20.png)
 
-![alt text](image-21.png)
+![alt text](imagens/image-21.png)
 
-![alt text](image-22.png)
+![alt text](imagens/image-22.png)
 
