@@ -50,12 +50,24 @@ public class DoASelect {
 		for(WebElement check: checks) {
 			if(check.getAttribute("value").equalsIgnoreCase("Carro")) {				
 				System.out.println("Elemento é Carro");
+				check.click();
 			} else {
 				System.out.println("Elemento é Moto");
 			}
-			
 		}
 	}
+	
+	public void selecionarRadio() throws InterruptedException {
+		
+		WebElement opcao1 = driver.findElement(By.id("masc"));
+		//Verifica se a checkbox já está selecionada:
+		opcao1.click();
+		
+		Thread.sleep(2000); 
+		
+
+	}
+
 
 	
 }
